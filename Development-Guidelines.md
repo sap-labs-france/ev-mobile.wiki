@@ -8,5 +8,4 @@ This Developer Guide is dedicated to developers working on the e-Mobility projec
 
 Development environment is setup correctly.
 
-# Front-end
-
+# Mobile
