@@ -1,1 +1,1 @@
-Welcome to the ev-mobile wiki!
+[Development Guidelines](https://github.com/LucasBrazi06/ev-mobile/wiki/Development-Guidelines)
