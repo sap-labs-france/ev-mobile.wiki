@@ -1,4 +1,4 @@
-[Development Guidelines](https://github.com/LucasBrazi06/ev-mobile/wiki/Development-Guidelines)
+[Development Guidelines](https://github.com/LucasBrazi06/ev-dashboard/wiki/Development-Guidelines)
 
 [Git Handling](https://github.com/LucasBrazi06/ev-dashboard/wiki/Git-Handling)
 
