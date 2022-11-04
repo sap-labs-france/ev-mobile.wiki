@@ -1,0 +1,2 @@
+## Error: building for iOS Simulator, but linking in object file built for iOS
+Solution: Exclude arm64 architecture for iOS simulators targets on both Release and Debug (See PR #943 https://github.com/sap-labs-france/ev-mobile/pull/943)
