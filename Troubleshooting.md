@@ -3,3 +3,4 @@ Solution: Exclude arm64 architecture for iOS simulators targets on both Release 
 
 ## Error: [MTLDebugDevice notifyExternalReferencesNonZeroOnDealloc:]:2951: failed assertion `The following Metal object is being destroyed while still required to be alive by the command buffer
 Solution: Go to Product -> Scheme -> Edit Scheme. In the diagnostic tab, disable API validation under 'Metal' section
+https://developer.apple.com/forums/thread/699119
